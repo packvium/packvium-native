@@ -122,7 +122,8 @@ pub unsafe extern "C" fn packvium_rebalance_json(
 /// # Safety
 ///
 /// `value` must be either null or a pointer previously returned by
-/// [`packvium_solve_json`], [`packvium_rebalance_json`] or
+/// [`packvium_solve_json`], [`packvium_rebalance_json`], [`packvium_commerce_quote`],
+/// [`packvium_commerce_evaluate_policy`], [`packvium_commerce_catalog_version_info`] or
 /// [`packvium_version`] that has not already been freed. Calling this more than
 /// once on the same non-null pointer (a double free) or on a pointer this library did
 /// not allocate is undefined behaviour.

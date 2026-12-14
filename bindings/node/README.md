@@ -15,7 +15,8 @@ npm installs exactly one of its optional platform packages, the one matching the
 The loader in `index.js` names every binary it can load by a literal specifier, and refuses
 a binary built for a different release than its own.
 
-Every package is published by the tagged release workflow of
-[packvium-native](https://github.com/packvium/packvium-native) with npm provenance.
+These packages are built and tested by the tagged release workflow of
+[packvium-native](https://github.com/packvium/packvium-native), but they are not published on
+npm yet. Until they are, `@packvium/engine` runs its JavaScript fallback.
 
 Documentation: [packvium.com](https://packvium.com). Licence: MIT.
