@@ -5,6 +5,14 @@ PyPI, `@packvium/native` and its platform packages on npm, and the C library on 
 Releases. The format follows [Keep a Changelog](https://keepachangelog.com/1.1.0/) and this
 project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.13.0]
+
+The compiled engines rebuilt on the 1.13.0 core. They no longer stack `compressible` items as
+rigid blocks under `quality`, they honour `ground_contact_rule: "single"`, and a registered
+scorer now ranks a load of one item type. Commerce refuses a fractional number in a policy
+predicate value or a request context. A new `examples/basic.c` calls the C ABI and releases
+every string it gets back.
+
 ## [1.12.0]
 
 The compiled engines rebuilt on the 1.12.0 core. The money ceiling now covers the sum of the
