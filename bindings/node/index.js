@@ -13,7 +13,7 @@
 'use strict';
 
 /** The release this loader belongs to; a binary from any other release is refused. */
-const EXPECTED_VERSION = '1.13.0';
+const EXPECTED_VERSION = '1.14.0';
 
 function firstLoadable(attempts) {
   const failures = [];
