@@ -5,6 +5,10 @@ PyPI, `@packvium/native` and its platform packages on npm, and the C library on 
 Releases. The format follows [Keep a Changelog](https://keepachangelog.com/1.1.0/) and this
 project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.14.0]
+
+Built from packvium-rust 1.14.0. No API change of its own.
+
 ## [1.13.0]
 
 The compiled engines rebuilt on the 1.13.0 core. They no longer stack `compressible` items as
