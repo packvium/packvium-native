@@ -18,3 +18,7 @@ web-time.workspace = true
 [dev-dependencies]
 libc.workspace = true
 serde_json.workspace = true
+
+# The block beam's experiment switch (`solvers/portfolio.rs`).
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ["cfg(packvium_block_beam)"] }
